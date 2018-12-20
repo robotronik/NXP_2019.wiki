@@ -3,19 +3,19 @@ salut to the NXP_2019 wiki!
 Equipe et membres:   
     
 Thlouçzk:   
-Victor - TrukBidule \\
-Guillaume - ?? \\
-Virgil - ?? \\
+Victor - TrukBidule     
+Guillaume - ??     
+Virgil - ??     
 
-My Little Phelma Returns:
-Esteban - Lecitedor \\
-Alexandre - le Rescapé 2A \\
-Thomas - ?? \\
+My Little Phelma Returns:     
+Esteban - Lecitedor     
+Alexandre - le Rescapé 2A     
+Thomas - ??     
 
-Marguerites Odorantes:
-Nikolas - Stanley \\
-Paul - ?? \\
-Xavier - XavRobo \\
+Marguerites Odorantes:     
+Nikolas - Stanley     
+Paul - ??     
+Xavier - XavRobo     
 
 
 
