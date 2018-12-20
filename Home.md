@@ -3,8 +3,8 @@ salut to the NXP_2019 wiki!
 Equipe et membres:
 
 Thlouçzk:
-Victor - TrukBidule
-Guillaume - ??
+Victor - TrukBidule \n
+Guillaume - ?? \n
 Virgil - ??
 
 My Little Phelma Returns:
