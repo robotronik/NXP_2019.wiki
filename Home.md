@@ -1,8 +1,8 @@
-salut to the NXP_2019 wiki!
-
-Equipe et membres:
-
-Thlouçzk:
+salut to the NXP_2019 wiki!      
+   
+Equipe et membres:   
+    
+Thlouçzk:   
 Victor - TrukBidule \\
 Guillaume - ?? \\
 Virgil - ?? \\
