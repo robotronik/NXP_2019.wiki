@@ -10,6 +10,7 @@ Virgil - ?? \\
 My Little Phelma Returns:
 Esteban - Lecitedor \\
 Alexandre - le Rescapé 2A \\
+Thomas - ?? \\
 
 Marguerites Odorantes:
 Nikolas - Stanley \\
