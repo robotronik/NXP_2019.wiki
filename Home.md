@@ -1,6 +1,6 @@
 salut to the NXP_2019 wiki!      
    
-Equipe et membres:   
+Equipes et membres:   
     
 Thlouçzk:   
 Victor - TrukBidule     
