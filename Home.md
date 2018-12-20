@@ -1,9 +1,20 @@
 salut to the NXP_2019 wiki!
 
-Page de Documentation (Liens utiles et agréables ((récréatif, jeune et dynami(qu/t)e)))
+Equipe et membres:
 
-Linescan Camera Doc:
-https://community.nxp.com/docs/DOC-1032
+Thlouçzk:
+Victor - TrukBidule
+Guillaume - ??
+Virgil - ??
+
+My Little Phelma Returns:
+Esteban - Lecitedor
+Alexandre - le Rescapé 2A
+
+Marguerites Odorantes:
+Nikolas - Stanley
+Paul - ??
+Xavier - XavRobo
 
 
 
