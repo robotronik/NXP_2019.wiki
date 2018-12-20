@@ -2,10 +2,10 @@ salut to the NXP_2019 wiki!
    
 Equipes et membres:   
     
-¿Thlouçzk?:   
+Thlouçzk:   
 Victor - TrukBidule     
-Guillaume - ??     
-Virgil - ??     
+Guillaume - Guillaume je sais pas quoi     
+Virgile - Wayhlan     
 
 My Little Phelma Returns:     
 Esteban - Lecitedor     
