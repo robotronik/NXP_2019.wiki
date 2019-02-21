@@ -13,9 +13,9 @@ Alexandre - le Rescapé 2A
 Thomas - ??     
 
 Marguerites Odorantes:     
-Nikolas - Stanley     
+Nikolas - Drop & Drag     
 Paul - Le Fleuriste     
-Xavier - XavRobo     
+Xavier - NPXav     
 
 
 
